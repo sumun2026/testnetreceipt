@@ -3,8 +3,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { CHAINS } from "@/lib/chains";
 
-// [VERIFY] swap in a real example tx you like
-const EXAMPLE = { chain: "base-sepolia", hash: "0x0000000000000000000000000000000000000000000000000000000000000000" };
+const EXAMPLE = { chain: "bsc", hash: "0xaeccb6268e13a6b0f4eb4c4bec83e6a760942d6bdb6d5a5105533277ca1a6a3f" };
 
 export default function ReceiptForm() {
   const router = useRouter();

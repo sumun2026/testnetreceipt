@@ -11,6 +11,12 @@ export interface ChainConfig {
 }
 
 export const CHAINS: ChainConfig[] = [
+  { slug: "bsc", name: "BNB Smart Chain", chainId: 56, rpc: "https://bsc-dataseed.binance.org", rpcFallback: "https://bsc-rpc.publicnode.com", explorer: "https://bscscan.com", nativeSymbol: "BNB" },
+  { slug: "ethereum", name: "Ethereum", chainId: 1, rpc: "https://ethereum-rpc.publicnode.com", rpcFallback: "https://eth.llamarpc.com", explorer: "https://etherscan.io", nativeSymbol: "ETH" },
+  { slug: "base", name: "Base", chainId: 8453, rpc: "https://mainnet.base.org", rpcFallback: "https://base-rpc.publicnode.com", explorer: "https://basescan.org", nativeSymbol: "ETH" },
+  { slug: "arbitrum", name: "Arbitrum One", chainId: 42161, rpc: "https://arb1.arbitrum.io/rpc", rpcFallback: "https://arbitrum-one-rpc.publicnode.com", explorer: "https://arbiscan.io", nativeSymbol: "ETH" },
+  { slug: "optimism", name: "Optimism", chainId: 10, rpc: "https://mainnet.optimism.io", rpcFallback: "https://optimism-rpc.publicnode.com", explorer: "https://optimistic.etherscan.io", nativeSymbol: "ETH" },
+  { slug: "polygon", name: "Polygon", chainId: 137, rpc: "https://polygon-rpc.com", rpcFallback: "https://polygon-bor-rpc.publicnode.com", explorer: "https://polygonscan.com", nativeSymbol: "POL" },
   { slug: "giwa-sepolia", name: "GIWA Sepolia", chainId: 91342, rpc: "https://sepolia-rpc.giwa.io", rpcFallback: "https://sepolia-rpc-flashblocks.giwa.io", explorer: "https://sepolia-explorer.giwa.io", nativeSymbol: "ETH" }, // [VERIFY] GIWA endpoints
   { slug: "arbitrum-sepolia", name: "Arbitrum Sepolia", chainId: 421614, rpc: "https://sepolia-rollup.arbitrum.io/rpc", rpcFallback: "https://arbitrum-sepolia-rpc.publicnode.com", explorer: "https://sepolia.arbiscan.io", nativeSymbol: "ETH" },
   { slug: "base-sepolia", name: "Base Sepolia", chainId: 84532, rpc: "https://sepolia.base.org", rpcFallback: "https://base-sepolia-rpc.publicnode.com", explorer: "https://sepolia.basescan.org", nativeSymbol: "ETH" },
